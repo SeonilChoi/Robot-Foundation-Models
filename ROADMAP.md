@@ -4,7 +4,7 @@
 
 | # | Stage | Paper |
 |---|---|---|
-| 1 | Transformer | [Attention Is All You Need](https://arxiv.org/pdf/1706.03762) |
+| 1 | Transformer | [Attention Is All You Need](papers/Transformer/Attention%20Is%20All%20You%20Need.pdf) |
 | 2 | Transformer | [ViT: An Image is Worth 16x16 Words](https://arxiv.org/pdf/2010.11929) |
 | 3 | Diffusion & Flow | [DDPM](https://arxiv.org/pdf/2006.11239) |
 | 4 | Diffusion & Flow | [Flow Matching](https://arxiv.org/pdf/2210.02747) |
